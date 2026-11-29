@@ -16,7 +16,6 @@ I am currently a fifth-year PhD candidate in Finance at the Sauder School of Bus
 My research interests include asset pricing, information in financial markets, and investments.
 
 ## Working Papers {#research}
-
 ### [Investor Horizon and Information Choice: Do Long-Term Investors Matter for Price Informativeness?](https://ssrn.com/abstract=7076439)
 
 **Abstract:**  
@@ -33,4 +32,4 @@ I examine whether advisers’ risk disclosures contain information that predicts
 
 ## Teaching {#teaching}
 
-**COMM 374 — Applied Financial Markets**, University of British Columbia · Instructor
+**COMM 374 — Applied Financial Markets**, University of British Columbia · Instructor · 2026
