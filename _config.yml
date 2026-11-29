@@ -72,7 +72,7 @@ plugins:
 author:
   name   : "Tina (Xi) Tian"
   avatar : "/assets/images/profile.jpg"
-  bio    : "PhD Candidate in Finance"
+  bio    : "PhD Candidate in Finance, UBC"
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope"
