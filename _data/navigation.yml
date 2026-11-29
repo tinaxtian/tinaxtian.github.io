@@ -12,5 +12,5 @@ main:
     url: /#research
   - title: "Teaching"
     url: /#teaching
-  - title: "CV"
-    url: /assets/files/Tina_Tian_CV.pdf
+  # - title: "CV"
+  #   url: /assets/files/Tina_Tian_CV.pdf
