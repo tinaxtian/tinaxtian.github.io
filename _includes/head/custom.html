@@ -33,5 +33,26 @@
 }
 
 #research {
-  scroll-margin-top: 1.5rem;
+  scroll-margin-top: 1.5rem;}
+gap: 1rem;
+  align-items: start;
+  margin: 1rem 0;
+}
+
+.paper-figure {
+  display: block;
+  margin: 0;
+}
+
+.paper-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 64em) {
+  .paper-with-figure {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  }
+}
 </style>
