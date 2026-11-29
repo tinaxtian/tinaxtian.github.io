@@ -70,7 +70,7 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : "Tina Tian"
+  name   : "Tina (Xi) Tian"
   avatar : "/assets/images/profile.jpg"
   bio    : "PhD Candidate in Finance"
   links:
