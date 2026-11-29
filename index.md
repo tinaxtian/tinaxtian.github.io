@@ -7,6 +7,9 @@ title: "Tina (Xi) Tian"
   #page-title {
     display: none;
   }
+.sidebar .author__name {
+  display: none;
+}
 </style>
 
 I am currently a fifth-year PhD candidate in Finance at the Sauder School of Business, University of British Columbia.
