@@ -76,8 +76,49 @@ gap: 1rem;
   scroll-margin-top: 5rem;
 }
 
+.masthead {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #fff;
+}
+
+.paper-with-figure {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+  margin: 1rem 0;
+}
+
+.paper-figure {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.paper-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 @media (min-width: 64em) {
+  #main {
+    max-width: none;
+  }
+
+  #main > .page {
+    padding-inline-end: 0;
+  }
+
   .sidebar.sticky {
     top: 5rem;
   }
+
+  .paper-with-figure {
+    grid-template-columns: minmax(0, 1fr) min(38%, 480px);
+  }
+}
 </style>
