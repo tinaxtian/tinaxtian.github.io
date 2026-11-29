@@ -29,7 +29,7 @@ I show that long-term and short-term investors play distinct and time-varying ro
       src="/assets/images/investor-horizon-price-informativeness.png"
       alt="Estimated contributions of long- and short-term institutional investors to price informativeness over time"
     >
-    <figcaption>Institutional investor horizons and price informativeness over time.</figcaption>
+    <figcaption>Estimated contributions of long- and short-term institutional investors to price informativeness over time</figcaption>
   </figure>
 </div>
 
