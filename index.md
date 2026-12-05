@@ -38,8 +38,19 @@ I show that long-term and short-term investors play distinct and time-varying ro
 ### The Information Content of Investment Adviser Risk Disclosure
 
 **Abstract:**  
-I examine whether advisers’ risk disclosures contain information that predicts the risk and performance of their long-equity holdings. I document that advisers with different investment horizons exhibit distinct incentives to disclose risk- and performance-relevant information. Among short-term transient advisers, risk disclosures positively predict subsequent portfolio risk but negatively predict future risk-adjusted returns. In contrast, among long-term dedicated advisers, risk disclosures are positively associated with future risk-adjusted returns. Economically, advisers in the highest risk-disclosure tercile outperform those in the lowest tercile by 5.5 percentage points per year before fees, based on DGTW-adjusted returns. Event-based evidence further suggests that long-term dedicated advisers in the highest risk-disclosure tercile appear more skilled at exploiting investment opportunities around corporate events. The finding that long-term dedicated advisers are more willing to disclose performance-relevant information is consistent with the higher arbitrage costs associated with long-term mispricing.
+I examine whether investment advisers’ risk disclosures contain information that predicts the risk and performance of their long-equity holdings. I document that advisers with different investment horizons exhibit distinct incentives to disclose risk- and performance-relevant information. Among short-term transient advisers, risk disclosures positively predict subsequent portfolio risk but negatively predict future risk-adjusted returns. In contrast, among long-term dedicated advisers, risk disclosures are positively associated with future risk-adjusted returns. Economically, advisers in the highest risk-disclosure tercile outperform those in the lowest tercile by 5.5 percentage points per year before fees, based on DGTW-adjusted returns. Event-based evidence further suggests that long-term dedicated advisers in the highest risk-disclosure tercile appear more skilled at exploiting investment opportunities around corporate events. The finding that long-term dedicated advisers are more willing to disclose performance-relevant information is consistent with the higher arbitrage costs associated with long-term mispricing.
 {:.research-abstract}
+
+**Selected conferences and seminars:** UBC brownbag (first-year summer paper, 2023)
+
+### IT Skills and Bank Performance 
+
+**Abstract:**  
+I study how digital transformation relates to U.S. banks’ workforce composition and performance. Over three decades, the IT labor share rose by 9.2%, and employees with stronger IT skills were more likely to perform digital-related tasks. Greater FinTech
+competition is associated with lower bank profit margins. As banks invest more in digital technology, profit margins fall for banks in the bottom quartile of existing IT human capital, while banks in the top quartile gain both profit margin and market share in
+small-business lending. The findings suggest that digital investment substitutes for IT human capital where it is scarce and complements it where it is abundant.
+{:.research-abstract}
+
 
 ## Teaching {#teaching}
 
