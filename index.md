@@ -49,9 +49,9 @@ I study how digital transformation relates to U.S. banks’ workforce compositio
 competition is associated with lower bank profit margins. As banks invest more in digital technology, profit margins fall for banks in the bottom quartile of existing IT human capital, while banks in the top quartile gain both profit margin and market share in
 small-business lending. The findings suggest that digital investment substitutes for IT human capital where it is scarce and complements it where it is abundant.
 {:.research-abstract}
--->
 
 **Selected conferences and seminars:** UBC brown bag (first-year summer paper, 2023)
+-->
 
 ## Teaching {#teaching}
 
