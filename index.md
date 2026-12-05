@@ -33,7 +33,7 @@ I show that long-term and short-term investors play distinct and time-varying ro
   </figure>
 </div>
 
-**Selected conferences and seminars:** UBC Summer Conference 2026 (poster), NFA 2026 (poster), IBFC 2026, SFU (invited seminar, 2026)
+**Selected conferences and seminars:** UBC brownbag (2025, 2026), UBC Summer Conference 2026 (poster), NFA 2026 (poster), IBFC 2026, SFU (invited seminar, 2026)
 
 ### The Information Content of Investment Adviser Risk Disclosure
 
